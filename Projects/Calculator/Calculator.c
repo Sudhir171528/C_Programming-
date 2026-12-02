@@ -2,7 +2,7 @@
 int sum(int,int);
 int sub(int,int);
 int mul(int,int);
-float div(int,int);
+float divided(int,int);
 int mod(int,int);
 int main()
 {
@@ -60,7 +60,7 @@ int main()
             }
             else
             {
-                div_result = div(a,b);
+                div_result = divided(a,b);
                 printf("Division of two number is %.2f\n",div_result);
             }
             break;
@@ -103,7 +103,7 @@ int mul(int x,int y)
     return x*y;
 }
 
-float div(int x,int y)
+float divided(int x,int y)
 {
     return (float)x/y;
 }

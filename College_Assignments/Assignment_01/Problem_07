@@ -12,9 +12,5 @@ int main()
   printf("After Swaping\n");
   printf("Value of a:%d\n",a);
   printf("Value of b:%d",b);
-
-
-
-
- return 0 ;
+  return 0 ;
 }

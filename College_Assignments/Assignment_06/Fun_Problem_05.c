@@ -3,11 +3,17 @@ void print_even_odd(int,int,int);
  
  int main()
  {
-     int start_num,end_num,choice;
+     int temp,start_num,end_num,choice;
      printf("Enter starting number:");
      scanf("%d",&start_num);
      printf("Enter ending number:");
      scanf("%d",&end_num);
+     if(start_num > end_num)
+     {
+        temp = start_num;
+        start_num = end_num;
+        end_num = temp;
+     }
      printf("1.Even\n");
      printf("2.Odd\n");
      printf("Enter your choice:");

@@ -5,7 +5,7 @@ void searching(int []);
 
 int main()
 {
-    int num[10],i,res,choice;
+    int num[10],i,choice;
     for(i = 0; i < 10; i++)
     {
         printf("Enter element at index [%d]:",i);

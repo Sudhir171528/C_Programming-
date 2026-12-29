@@ -11,15 +11,12 @@ int main()
 }
 void strcpy1(char x[],char y[])
 {
-    int i,j;
+    int i;
     i = 0;
     while(x[i] != '\0')
     {
+        y[i] = x[i];
         i++;
-    }
-    for( j = 0; x[j] != '\0'; j++)
-    {
-        y[j] = x[j];
     }
     y[i] = '\0';
     printf("The copied string is %s\n",y);
